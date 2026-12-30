@@ -1,6 +1,6 @@
 ## Hi there, I'm Tech!
 
-I'm a small content creator on [YouTube](https://youtube.com/@tech.entertainment_) (_that just hit 5years of existance_) the creator of [tOS (techDesktopEnvironment)](https://t-os.onepage.me) (repository [here](https://github.com/techmediaYT/tOS)) and a technical person, that is very good with technology. 
+I'm a small content creator on [YouTube](https://youtube.com/@tech.entertainment_) (_that just hit 5years of existance_) the creator of [tOS (techOperatingSystem)](https://t-os.onepage.me) (repository [here](https://github.com/techmediaYT/tOS)) and a technical person, that is very good with technology. 
 
 ### Quick stuff about me!
 
